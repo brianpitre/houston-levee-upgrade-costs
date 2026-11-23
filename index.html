@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}a.save-pdf{text-decoration:none;display:inline-block}</style>
+</head>
+<body>
+<title>Houston Levee Upgrade Costs</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Source+Serif+4:ital,wght@0,300;1,300;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* One column of report sections under a black cover band, the TLC standard style. */
+:root {
+  --bg: #ffffff; --surface: #ffffff; --wash: #f7f7f7; --paper: #ffffff;
+  --text: #111111; --heading: #000000; --muted: #6d6d6d; --border: #e1e1e1; --rule: #000000;
+  --band: #000000; --band-text: #ffffff; --band-dim: rgba(255,255,255,.55);
+  --green: #589a61; --green-ink: #3d7345; --green-wash: #f2f8f3;
+  --paid: #589a61; --todo: #2366ad;
+  --grid: #ececec; --axis: #bdbdbd; --today: #9a9a9a; --quiet: #a3a3a3;
+  --tip-edge: rgba(11,11,11,.12); --shadow: rgba(0,0,0,.12);
+  --font: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+}
+html { font-size: 16px; }
+body { font-family: var(--font); font-size: 1rem; color: var(--text); background: var(--bg); line-height: 1.6;
+       -webkit-font-smoothing: antialiased; }
+.page-wrap { max-width: 960px; margin: 0 auto; padding-block: 0 4rem;
+             padding-left: max(2rem, env(safe-area-inset-left, 0px)); padding-right: max(2rem, env(safe-area-inset-right, 0px)); }
+.nw { white-space: nowrap; }
+
+.cover { background: var(--band); color: var(--band-text); text-align: center; position: relative;
+         overflow: hidden; padding: 3.5rem 2.5rem 3.25rem; margin-bottom: 2.75rem; }
+.cover::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 5px; background: var(--green); }
+.cover-tag { display: inline-block; background: var(--green); color: var(--band-text); font-size: .7rem; font-weight: 700;
+             text-transform: uppercase; letter-spacing: 2px; padding: 4px 14px; border-radius: 50px; margin-bottom: 1.4rem; }
+.cover h1 { color: var(--band-text); font-size: 3rem; font-weight: 900; text-transform: uppercase; letter-spacing: -1px;
+            line-height: 1.05; margin-bottom: .9rem; text-wrap: balance; }
+.cover .subtitle { font-size: .8rem; color: var(--band-dim); letter-spacing: 3px; text-transform: uppercase; font-weight: 600;
+                   text-wrap: balance; }
+
+section { margin-bottom: 3rem; }
+.section-label { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 3px; color: var(--green); margin-bottom: .4rem; }
+h2 { font-size: 1.6rem; font-weight: 900; text-transform: uppercase; letter-spacing: -.3px; line-height: 1.15; color: var(--heading);
+     margin-bottom: .5rem; text-wrap: balance; }
+.lede { font-family: var(--font-serif); font-style: italic; font-weight: 300; font-size: 1.05rem; color: var(--muted); margin-bottom: 1.25rem; }
+
+/* Stat tiles */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .75rem; }
+.tile { border: 1px solid var(--border); border-top: 4px solid var(--rule); padding: .85rem 1rem; display: flex; flex-direction: column; }
+.tile > span { font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); }
+.tile strong { font-size: 1.45rem; font-weight: 900; line-height: 1.25; margin-top: .2rem; color: var(--heading); }
+.tile small { font-size: .76rem; color: var(--muted); margin-top: auto; padding-top: .2rem; }
+
+/* Paid against still to pay */
+.meter { margin-top: 1.1rem; }
+.meter-bar { display: flex; gap: 2px; height: 12px; }
+.meter-bar span { flex-basis: 0; }
+.meter-bar span:last-child { border-radius: 0 4px 4px 0; }
+.meter-key { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; font-size: .8rem; margin-top: .45rem; }
+.meter-key span { display: inline-flex; align-items: center; gap: .45rem; }
+.meter-key b, .legend b { font-weight: 800; }
+
+.callout { background: var(--green-wash); border-left: 5px solid var(--green); padding: 1rem 1.3rem; margin-top: 1.25rem; font-size: .9rem; }
+.callout p + p { margin-top: .45rem; }
+
+/* Shared bits */
+.c-paid { fill: var(--paid); background: var(--paid); }
+.c-todo { fill: var(--todo); background: var(--todo); }
+.legend i, .meter-key i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; flex: none; }
+.chip { display: inline-block; font-size: .58rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; line-height: 1.6;
+        color: var(--green-ink); background: var(--green-wash); border-radius: 50px; padding: 0 8px; vertical-align: 2px; white-space: nowrap; }
+.doc { display: flex; align-items: center; gap: .35rem; width: fit-content; max-width: 100%; font-size: .78rem; font-weight: 600;
+       color: var(--text); text-decoration: none; margin-top: .3rem; }
+.doc .t { border-bottom: 1px solid var(--green); line-height: 1.35; }
+.doc:hover .t { color: var(--green-ink); border-bottom-width: 2px; }
+.doc .ic { width: 11px; height: 13px; flex: none; color: var(--green-ink); }
+.est { display: inline-block; width: 2.6em; margin-left: .3rem; text-align: left; font-size: .6rem; font-weight: 700;
+       letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+.note { font-family: var(--font-serif); font-style: italic; color: var(--green-ink); }
+
+/* Tables */
+.tbl { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.tbl th { background: var(--band); color: var(--band-text); padding: .6rem .9rem; text-align: left; font-size: .66rem;
+          font-weight: 700; text-transform: uppercase; letter-spacing: 1px; white-space: nowrap; }
+.tbl td { padding: .65rem .9rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+.tbl .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tbl .item b { font-weight: 800; }
+.tbl .detail { display: block; font-size: .78rem; color: var(--muted); }
+
+/* The whole project */
+.items td { padding: .8rem .9rem; }
+.items td.num { width: 9.75rem; }
+.items .line { display: block; font-size: .78rem; color: var(--muted); margin-top: .15rem; }
+.items .line .chip { margin-right: .3rem; }
+.items .line .note { font-size: .84rem; }
+.items tr.total td { border-top: 2px solid var(--rule); border-bottom: none; font-weight: 900; }
+.sum { font-size: .88rem; color: var(--muted); margin-top: .9rem; }
+.sum b { color: var(--text); font-weight: 800; }
+
+/* Chart */
+.legend { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font-size: .82rem; margin-top: .5rem; }
+.legend span { display: inline-flex; align-items: center; gap: .45rem; }
+.chart { position: relative; margin-top: .75rem; }
+.chart-scroll { overflow-x: auto; }
+.chart svg { display: block; width: 100%; height: auto; font-family: var(--font); }
+.chart-desk svg { min-width: 620px; }
+.chart-mob { display: none; }
+.chart-mob svg { max-width: 480px; }
+.chart .grid { stroke: var(--grid); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .base { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .tick { font-size: 11px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.chart .mon { font-size: 12px; fill: var(--text); font-weight: 600; }
+.chart .mon.quiet { fill: var(--quiet); font-weight: 500; }
+.chart .yr { font-size: 10px; fill: var(--muted); font-weight: 700; letter-spacing: 1px; }
+.chart .cap { font-size: 12px; font-weight: 800; fill: var(--heading); }
+.chart .today line { stroke: var(--today); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .today text { font-size: 9.5px; fill: var(--muted); font-weight: 700; letter-spacing: 1.5px; }
+.chart .ms text { font-size: 11px; fill: var(--text); font-weight: 600; }
+.chart .ms rect { fill: var(--heading); }
+.chart .bar { transition: opacity .12s; }
+.chart svg.dim .col .bar { opacity: .3; }
+.chart svg.dim .col.on .bar { opacity: 1; }
+.chart .hit { fill: transparent; pointer-events: all; outline: none; }
+.chart .hit:focus-visible { stroke: var(--heading); stroke-width: 1; }
+.tip { position: absolute; z-index: 2; pointer-events: none; background: var(--surface); border: 1px solid var(--tip-edge);
+       box-shadow: 0 6px 18px var(--shadow); padding: .55rem .75rem; font-size: .8rem; min-width: 190px; }
+.tip[hidden] { display: none; }
+.tip-h { font-size: .64rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); margin-bottom: .3rem; }
+.tip-r { display: flex; align-items: center; gap: .5rem; line-height: 1.7; }
+.tip-k { width: 12px; height: 2px; flex: none; }
+.tip-r strong { font-weight: 800; font-variant-numeric: tabular-nums; }
+.tip-r span:last-child { color: var(--muted); }
+.tip-t { border-top: 1px solid var(--border); margin-top: .3rem; padding-top: .3rem; }
+
+/* Schedule */
+.table-wrap { overflow-x: auto; }
+.sched td.date { white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; width: 7.5rem; }
+.sched td.item .chip { margin-left: .4rem; }
+.sched .note { display: block; font-size: .86rem; }
+.sched tr.month td { border-top: 2px solid var(--rule); border-bottom: 1px solid var(--border); padding-top: 1.1rem; }
+.sched tr.month:first-child td { border-top: none; }
+.sched tr.month .mname { font-weight: 900; text-transform: uppercase; letter-spacing: .5px; }
+.sched tr.month .num { font-weight: 900; }
+.sched .run { display: block; font-size: .7rem; font-weight: 600; color: var(--muted); letter-spacing: .3px; }
+.sched .run-m { display: none; }
+.sched tr.ms td { background: var(--wash); }
+.sched tr.ms .item { font-weight: 700; }
+.sched .msd { font-size: .75rem; margin-right: .45rem; vertical-align: 1px; }
+.sched tr.now td { border-bottom: none; padding: .35rem .9rem; }
+.sched tr.now span { display: flex; align-items: center; gap: .6rem; font-size: .64rem; font-weight: 700; letter-spacing: 1.5px;
+                     text-transform: uppercase; color: var(--green-ink); }
+.sched tr.now span::after { content: ''; flex: 1; border-top: 2px solid var(--green); }
+
+/* Documents */
+.docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: .75rem; }
+.doc-card { border: 1px solid var(--border); border-top: 4px solid var(--rule); padding: .85rem 1rem; display: flex; flex-direction: column;
+            gap: .35rem; min-width: 0; }
+.doc-card .doc { font-size: .92rem; font-weight: 800; margin: 0; }
+.doc-card .doc .ic { width: 12px; height: 14px; }
+.doc-meta { font-size: .64rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); }
+.doc-card p { font-size: .85rem; }
+.doc-sums { font-size: .8rem; font-weight: 600; margin-top: auto; padding-top: .45rem; border-top: 1px solid var(--border); }
+.doc-sums span { display: block; }
+.chip.quiet { color: var(--muted); background: var(--wash); }
+.doc-meta .chip { margin-left: .5rem; vertical-align: 1px; }
+.doc-card .record-note { font-family: var(--font-serif); font-style: italic; font-size: .9rem; color: var(--muted); }
+
+footer { border-top: 1px solid var(--border); padding-top: 1.25rem; margin-top: 3rem; font-size: .68rem; color: var(--muted);
+         letter-spacing: 1.5px; text-transform: uppercase; text-align: center; font-weight: 600; text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) { .chart .bar { transition: none; } }
+@media print {
+  @page { margin: 12mm; }
+  html { font-size: 12.5px; }
+  .page-wrap { max-width: none; padding: 0; }
+  .cover, .cover-tag, .tbl th, .callout, .legend i, .meter-key i, .meter-bar span, .chip, .sched tr.ms td, .chart svg
+    { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .tip { display: none; }
+  .chart-desk { display: block !important; }
+  .chart-mob { display: none !important; }
+  .chart-desk svg { min-width: 0; }
+  .tbl tr, .tile, .doc-card { break-inside: avoid; }
+}
+@media (max-width: 700px) {
+  .chart-desk { display: none; }
+  .chart-mob { display: block; }
+}
+@media (max-width: 640px) {
+  .page-wrap { padding-block: 0 3rem; padding-left: max(16px, env(safe-area-inset-left, 0px));
+               padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .tiles { grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .tile { padding: .7rem .75rem; }
+  .tile strong { font-size: 1.15rem; }
+  .tile small { font-size: .7rem; line-height: 1.45; }
+  .cover { padding: 2.5rem 1.25rem 2.25rem; }
+  .cover h1 { font-size: 2.1rem; }
+  h2 { font-size: 1.3rem; }
+  .est { display: block; width: auto; margin: 0; }
+  /* The whole project: each item becomes a card, its three amounts side by side under the name. */
+  .items thead { display: none; }
+  .items, .items tbody, .items td { display: block; }
+  .items tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: .6rem; align-items: start;
+              padding: .85rem 0; border-bottom: 1px solid var(--border); }
+  .items td, .items td.num { padding: 0; border: none; width: auto; }
+  .items td.item { grid-column: 1 / -1; padding-bottom: .55rem; }
+  .items td.num { text-align: left; font-size: .8rem; }
+  .items td.num::before { content: attr(data-label); display: block; font-size: .56rem; font-weight: 700; letter-spacing: 1px;
+                          text-transform: uppercase; color: var(--muted); }
+  .items tr.total { border-top: 2px solid var(--rule); border-bottom: none; }
+  .items tr.total td { border: none; }
+  .sched th, .sched td { padding: .55rem .5rem; }
+  .sched td.date { width: auto; font-size: .78rem; }
+  .sched td.num { font-size: .82rem; }
+  .sched .run, .sched .wd { display: none; }
+  .sched .run-m { display: block; font-size: .7rem; font-weight: 600; color: var(--muted); text-transform: none; letter-spacing: .3px; }
+  .sched td.item .chip { margin-left: .3rem; }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121212; --surface: #1a1a1a; --wash: #1e1e1e;
+    --text: #ecebe8; --heading: #ffffff; --muted: #a3a29e; --border: #2e2e2e; --rule: #ecebe8;
+    --green-ink: #93cf9b; --green-wash: #16241a;
+    --grid: #262626; --axis: #484848; --today: #7d7d7d; --quiet: #5e5e5e;
+    --tip-edge: rgba(255,255,255,.14); --shadow: rgba(0,0,0,.55);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+    --bg: #121212; --surface: #1a1a1a; --wash: #1e1e1e;
+    --text: #ecebe8; --heading: #ffffff; --muted: #a3a29e; --border: #2e2e2e; --rule: #ecebe8;
+    --green-ink: #93cf9b; --green-wash: #16241a;
+    --grid: #262626; --axis: #484848; --today: #7d7d7d; --quiet: #5e5e5e;
+    --tip-edge: rgba(255,255,255,.14); --shadow: rgba(0,0,0,.55);
+    color-scheme: dark;
+}
+
+/* Documents open in place on the shared page. */
+.docs.share { grid-template-columns: minmax(0, 1fr); }
+.doc-title { display: flex; align-items: flex-start; gap: .4rem; font-size: .95rem; font-weight: 800; color: var(--heading); }
+.doc-title .ic { width: 12px; height: 14px; flex: none; margin-top: .3rem; color: var(--green-ink); }
+.view { margin-top: .5rem; }
+.view summary { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; list-style: none; font-size: .76rem;
+                font-weight: 700; letter-spacing: .4px; padding: .3rem .85rem; border: 1px solid var(--text); border-radius: 50px; }
+.view summary::-webkit-details-marker { display: none; }
+.view summary::after { content: '▾'; font-size: .7rem; }
+.view[open] summary::after { content: '▴'; }
+.view summary:hover { background: var(--wash); }
+.view .opened, .view[open] .closed { display: none; }
+.view[open] .opened { display: inline; }
+.view summary:focus-visible, .save-pdf:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.view-body { display: flex; flex-direction: column; gap: .6rem; margin-top: .75rem; }
+.doc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem; }
+.save-pdf { font: inherit; font-size: .76rem; font-weight: 700; letter-spacing: .4px; color: var(--bg); background: var(--heading);
+            border: 1px solid var(--heading); border-radius: 50px; padding: .3rem .9rem; cursor: pointer; }
+.save-pdf:disabled { opacity: .6; cursor: progress; }
+.save-status, .share-note { font-size: .78rem; color: var(--muted); }
+.scan { overflow-x: auto; border: 1px solid var(--border); background: var(--paper); }
+.scan img { display: block; width: 100%; height: auto; }
+@media (max-width: 640px) {
+  .scan img { width: 640px; max-width: none; }
+}
+</style>
+<!-- Generated by build_upgrade_costs.py --share from upgrade_costs.json. Edit the JSON and re-run; don't hand-edit this file. -->
+<div class="page-wrap">
+<header class="cover"><div class="cover-tag">The Life Church</div><h1>Houston Levee Upgrade</h1><p class="subtitle">Auditorium Stage Refresh · Costs</p></header><section><div class="section-label">Overview</div><h2>Where the project stands</h2><p class="lede">Updated 20 Nov 2026, ahead of the upgrade in February 2027. Amounts with a document behind them come from that invoice or quote; anything marked est. is the cost sheet’s estimate.</p><div class="tiles"><div class="tile"><span>Whole project</span><strong>$1,379,512</strong><small>Sheet estimate <span class="nw">$1,389,340</span></small></div><div class="tile"><span>Paid</span><strong>$496,230</strong><small>36% · 1 payment · <span class="nw">Aug 2026</span></small></div><div class="tile"><span>Still to pay</span><strong>$883,282</strong><small>64% · 6 payments · <span class="nw">Nov 2026 – Feb 2027</span></small></div><div class="tile"><span>Next payment</span><strong>$56,847</strong><small>Vario Hoist (rigging) · <span class="nw">planned 5 Nov 2026</span></small></div></div><div class="meter" role="img" aria-label="Paid $496,230, 36%; still to pay $883,282, 64%"><div class="meter-bar"><span class="c-paid" style="flex-grow:49623037"></span><span class="c-todo" style="flex-grow:88328177"></span></div><div class="meter-key"><span><i class="c-paid"></i>Paid <b>36%</b></span><span><i class="c-todo"></i>Still to pay <b>64%</b></span></div></div><div class="callout"><p><strong>4 Jan 2027 is the big one:</strong> $768,614 across 3 payments, 87% of what’s still to pay.</p><p><strong>Could move:</strong> Steel Labor, $100,000: or billed after the January 2027 install.</p><p><strong>Against the sheet:</strong> the whole project comes to $1,379,512, $9,828 under the sheet’s $1,389,340. RED cameras and lenses: $172,384, against $175,000 on the sheet. Vario Hoist (rigging): $56,847, against $70,000 on the sheet. Vello Storm 4000: $37,820, against $31,880 on the sheet.</p></div></section><section><div class="section-label">By item</div><h2>The whole project</h2><div class="table-wrap"><table class="tbl items"><thead><tr><th>Item</th><th class="num">Estimate</th><th class="num">Paid</th><th class="num">Still to pay</th></tr></thead><tbody><tr><td class="item"><b>ROE LED System</b><span class="line"><span class="chip">✓ Paid</span>14 Aug 2026 · Deposit (50%)</span><span class="line">Due 4 Jan 2027 · Balance (50%)</span><a class="doc" href="#doc-solotech-deposit" data-doc="solotech-deposit"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Solotech deposit invoice <span class="nw">DEP-SI000066</span></span></a></td><td class="num" data-label="Estimate">$992,460.00</td><td class="num" data-label="Paid">$496,230.37</td><td class="num" data-label="Still to pay">$496,230.37<span class="est"></span></td></tr><tr><td class="item"><b>RED cameras and lenses</b><span class="line">Planned 4 Jan 2027 · 11 cameras, 5 lenses, 6 lens adapters and shipping</span><a class="doc" href="#doc-solotech-cameras" data-doc="solotech-cameras"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Solotech camera quote <span class="nw">SQ-47241</span></span></a></td><td class="num" data-label="Estimate">$175,000.00</td><td class="num" data-label="Paid">—</td><td class="num" data-label="Still to pay">$172,384.00<span class="est"></span></td></tr><tr><td class="item"><b>Vario Hoist (rigging)</b><span class="line">Planned 5 Nov 2026 · 4 used hoists, drives and cables</span><a class="doc" href="#doc-fivepoints-hoists" data-doc="fivepoints-hoists"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Five Points Rigging quote <span class="nw">26-0270</span></span></a></td><td class="num" data-label="Estimate">$70,000.00</td><td class="num" data-label="Paid">—</td><td class="num" data-label="Still to pay">$56,847.40<span class="est"></span></td></tr><tr><td class="item"><b>Vello Storm 4000</b><span class="line">Planned 30 Nov 2026 · 80 strobes, 6 moving heads and shipping</span><a class="doc" href="#doc-vello-proforma" data-doc="vello-proforma"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Vello pro forma invoice <span class="nw">V20261119Z1</span></span></a></td><td class="num" data-label="Estimate">$31,880.00</td><td class="num" data-label="Paid">—</td><td class="num" data-label="Still to pay">$37,820.00<span class="est"></span></td></tr><tr><td class="item"><b>Rigging Labor</b><span class="line">Planned 22 Feb 2027 · <i class="note">Billed after install</i></span></td><td class="num" data-label="Estimate">$20,000.00</td><td class="num" data-label="Paid">—</td><td class="num" data-label="Still to pay">$20,000.00<span class="est">est.</span></td></tr><tr><td class="item"><b>Steel Labor</b><span class="line">Planned 4 Jan 2027 · <i class="note">Or billed after the January 2027 install</i></span></td><td class="num" data-label="Estimate">$100,000.00</td><td class="num" data-label="Paid">—</td><td class="num" data-label="Still to pay">$100,000.00<span class="est">est.</span></td></tr><tr class="total"><td class="item"><b>Total</b></td><td class="num" data-label="Estimate">$1,389,340.00</td><td class="num" data-label="Paid">$496,230.37</td><td class="num" data-label="Still to pay">$883,281.77<span class="est"></span></td></tr></tbody></table></div><p class="sum">Paid plus still to pay: <b>$1,379,512.14</b>, $9,827.86 under the sheet’s $1,389,340.00.</p></section><section><div class="section-label">By month</div><h2>Money out by month</h2><div class="legend"><span><i class="c-paid"></i>Paid <b>$496,230</b></span><span><i class="c-todo"></i>Still to pay <b>$883,282</b></span></div><div class="chart"><div class="chart-scroll chart-desk"><svg viewBox="0 0 760 330" role="group" aria-label="Payments by month, paid and still to pay"><line class="base" x1="64" x2="742" y1="230.0" y2="230.0"/><text class="tick" x="54" y="234.0" text-anchor="end">$0</text><line class="grid" x1="64" x2="742" y1="181.0" y2="181.0"/><text class="tick" x="54" y="185.0" text-anchor="end">$200K</text><line class="grid" x1="64" x2="742" y1="132.0" y2="132.0"/><text class="tick" x="54" y="136.0" text-anchor="end">$400K</text><line class="grid" x1="64" x2="742" y1="83.0" y2="83.0"/><text class="tick" x="54" y="87.0" text-anchor="end">$600K</text><line class="grid" x1="64" x2="742" y1="34.0" y2="34.0"/><text class="tick" x="54" y="38.0" text-anchor="end">$800K</text><g class="today"><line x1="417.5" x2="417.5" y1="26" y2="230"/><text x="417.5" y="20" text-anchor="middle">TODAY</text></g><text class="mon" x="112.4" y="250" text-anchor="middle">Aug</text><text class="yr" x="112.4" y="265" text-anchor="middle">2026</text><g class="col"><path class="bar c-paid" d="M100.4,230.0V112.4Q100.4,108.4 104.4,108.4H120.4Q124.4,108.4 124.4,112.4V230.0Z"/><text class="cap" x="112.4" y="100.4" text-anchor="middle">$496K</text><rect class="hit" x="64.0" y="14" width="96.9" height="216" tabindex="0" aria-label="August 2026: Paid $496,230; month total $496,230" data-month="August 2026" data-total="$496,230" data-rows="[[&quot;Paid&quot;, &quot;$496,230&quot;, &quot;var(--paid)&quot;]]"/></g><text class="mon" x="209.3" y="250" text-anchor="middle">Sep</text><text class="mon" x="306.1" y="250" text-anchor="middle">Oct</text><text class="mon" x="403.0" y="250" text-anchor="middle">Nov</text><g class="col"><path class="bar c-todo" d="M391.0,230.0V210.8Q391.0,206.8 395.0,206.8H411.0Q415.0,206.8 415.0,210.8V230.0Z"/><text class="cap" x="403.0" y="198.8" text-anchor="middle">$95K</text><rect class="hit" x="354.6" y="14" width="96.9" height="216" tabindex="0" aria-label="November 2026: Still to pay $94,667; month total $94,667" data-month="November 2026" data-total="$94,667" data-rows="[[&quot;Still to pay&quot;, &quot;$94,667&quot;, &quot;var(--todo)&quot;]]"/></g><text class="mon" x="499.9" y="250" text-anchor="middle">Dec</text><text class="mon" x="596.7" y="250" text-anchor="middle">Jan</text><text class="yr" x="596.7" y="265" text-anchor="middle">2027</text><g class="col"><path class="bar c-todo" d="M584.7,230.0V45.7Q584.7,41.7 588.7,41.7H604.7Q608.7,41.7 608.7,45.7V230.0Z"/><text class="cap" x="596.7" y="33.7" text-anchor="middle">$769K</text><rect class="hit" x="548.3" y="14" width="96.9" height="216" tabindex="0" aria-label="January 2027: Still to pay $768,614; month total $768,614" data-month="January 2027" data-total="$768,614" data-rows="[[&quot;Still to pay&quot;, &quot;$768,614&quot;, &quot;var(--todo)&quot;]]"/></g><text class="mon" x="693.6" y="250" text-anchor="middle">Feb</text><g class="col"><path class="bar c-todo" d="M681.6,230.0V229.1Q681.6,225.1 685.6,225.1H701.6Q705.6,225.1 705.6,229.1V230.0Z"/><text class="cap" x="693.6" y="217.1" text-anchor="middle">$20K</text><rect class="hit" x="645.1" y="14" width="96.9" height="216" tabindex="0" aria-label="February 2027: Still to pay $20,000; month total $20,000" data-month="February 2027" data-total="$20,000" data-rows="[[&quot;Still to pay&quot;, &quot;$20,000&quot;, &quot;var(--todo)&quot;]]"/></g><g class="ms"><rect x="690.1" y="278.5" width="7" height="7" transform="rotate(45 693.6 282.0)"/><text x="742.0" y="305.0" text-anchor="end">Houston Levee upgrade</text></g></svg></div><div class="chart-mob"><svg viewBox="0 0 360 218" role="group" aria-label="Payments by month, paid and still to pay"><line class="base" x1="74" x2="74" y1="4" y2="214"/><text class="mon" x="0" y="23.0">Aug 2026</text><g class="col"><path class="bar c-paid" d="M74.0,12.0H205.6Q209.6,12.0 209.6,16.0V22.0Q209.6,26.0 205.6,26.0H74.0Z"/><text class="cap" x="215.6" y="23.0">$496K</text><rect class="hit" x="0" y="4" width="360" height="30" tabindex="0" aria-label="August 2026: Paid $496,230; month total $496,230" data-month="August 2026" data-total="$496,230" data-rows="[[&quot;Paid&quot;, &quot;$496,230&quot;, &quot;var(--paid)&quot;]]"/></g><text class="mon quiet" x="0" y="53.0">Sep 2026</text><text class="mon quiet" x="0" y="83.0">Oct 2026</text><text class="mon" x="0" y="113.0">Nov 2026</text><g class="col"><path class="bar c-todo" d="M74.0,102.0H95.9Q99.9,102.0 99.9,106.0V112.0Q99.9,116.0 95.9,116.0H74.0Z"/><text class="cap" x="105.9" y="113.0">$95K</text><g class="today"><text x="148.3" y="112.5">TODAY · 20 NOV</text></g><rect class="hit" x="0" y="94" width="360" height="30" tabindex="0" aria-label="November 2026: Still to pay $94,667; month total $94,667" data-month="November 2026" data-total="$94,667" data-rows="[[&quot;Still to pay&quot;, &quot;$94,667&quot;, &quot;var(--todo)&quot;]]"/></g><text class="mon quiet" x="0" y="143.0">Dec 2026</text><text class="mon" x="0" y="173.0">Jan 2027</text><g class="col"><path class="bar c-todo" d="M74.0,162.0H280.0Q284.0,162.0 284.0,166.0V172.0Q284.0,176.0 280.0,176.0H74.0Z"/><text class="cap" x="290.0" y="173.0">$769K</text><rect class="hit" x="0" y="154" width="360" height="30" tabindex="0" aria-label="January 2027: Still to pay $768,614; month total $768,614" data-month="January 2027" data-total="$768,614" data-rows="[[&quot;Still to pay&quot;, &quot;$768,614&quot;, &quot;var(--todo)&quot;]]"/></g><text class="mon" x="0" y="203.0">Feb 2027</text><g class="col"><path class="bar c-todo" d="M74.0,192.0H75.5Q79.5,192.0 79.5,196.0V202.0Q79.5,206.0 75.5,206.0H74.0Z"/><text class="cap" x="85.5" y="203.0">$20K</text><g class="ms"><rect x="128.4" y="195.5" width="7" height="7" transform="rotate(45 131.9 199.0)"/><text x="140.9" y="203.0">Houston Levee upgrade</text></g><rect class="hit" x="0" y="184" width="360" height="30" tabindex="0" aria-label="February 2027: Still to pay $20,000; month total $20,000" data-month="February 2027" data-total="$20,000" data-rows="[[&quot;Still to pay&quot;, &quot;$20,000&quot;, &quot;var(--todo)&quot;]]"/></g></svg></div><div class="tip" hidden></div></div></section><section><div class="section-label">Schedule</div><h2>Every payment, in order</h2><div class="table-wrap"><table class="tbl sched"><thead><tr><th>Date</th><th>Item</th><th class="num">Amount</th></tr></thead><tbody><tr class="month"><td colspan="2" class="mname">August 2026<span class="run-m">Running total $496,230.37</span></td><td class="num">$496,230.37<span class="est"></span><span class="run">Running total $496,230.37<span class="est"></span></span></td></tr><tr><td class="date"><span class="wd">Fri </span>14 Aug</td><td class="item"><b>ROE LED System</b><span class="chip">✓ Paid</span><span class="detail">Deposit (50%)</span><a class="doc" href="#doc-solotech-deposit" data-doc="solotech-deposit"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Solotech deposit invoice <span class="nw">DEP-SI000066</span></span></a></td><td class="num">$496,230.37<span class="est"></span></td></tr><tr class="month"><td colspan="2" class="mname">November 2026<span class="run-m">Running total $590,897.77</span></td><td class="num">$94,667.40<span class="est"></span><span class="run">Running total $590,897.77<span class="est"></span></span></td></tr><tr><td class="date"><span class="wd">Thu </span>5 Nov</td><td class="item"><b>Vario Hoist (rigging)</b><span class="detail">4 used hoists, drives and cables</span><a class="doc" href="#doc-fivepoints-hoists" data-doc="fivepoints-hoists"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Five Points Rigging quote <span class="nw">26-0270</span></span></a></td><td class="num">$56,847.40<span class="est"></span></td></tr><tr class="now"><td colspan="3"><span>Today · 20 Nov 2026</span></td></tr><tr><td class="date"><span class="wd">Mon </span>30 Nov</td><td class="item"><b>Vello Storm 4000</b><span class="detail">80 strobes, 6 moving heads and shipping</span><a class="doc" href="#doc-vello-proforma" data-doc="vello-proforma"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Vello pro forma invoice <span class="nw">V20261119Z1</span></span></a></td><td class="num">$37,820.00<span class="est"></span></td></tr><tr class="month"><td colspan="2" class="mname">January 2027<span class="run-m">Running total $1,359,512.14</span></td><td class="num">$768,614.37<span class="est"></span><span class="run">Running total $1,359,512.14<span class="est"></span></span></td></tr><tr><td class="date"><span class="wd">Mon </span>4 Jan</td><td class="item"><b>ROE LED System</b><span class="detail">Balance (50%)</span><a class="doc" href="#doc-solotech-deposit" data-doc="solotech-deposit"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Solotech deposit invoice <span class="nw">DEP-SI000066</span></span></a></td><td class="num">$496,230.37<span class="est"></span></td></tr><tr><td class="date"><span class="wd">Mon </span>4 Jan</td><td class="item"><b>RED cameras and lenses</b><span class="detail">11 cameras, 5 lenses, 6 lens adapters and shipping</span><a class="doc" href="#doc-solotech-cameras" data-doc="solotech-cameras"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span class="t">Solotech camera quote <span class="nw">SQ-47241</span></span></a></td><td class="num">$172,384.00<span class="est"></span></td></tr><tr><td class="date"><span class="wd">Mon </span>4 Jan</td><td class="item"><b>Steel Labor</b><span class="note">Or billed after the January 2027 install</span></td><td class="num">$100,000.00<span class="est">est.</span></td></tr><tr class="month"><td colspan="2" class="mname">February 2027<span class="run-m">Running total $1,379,512.14</span></td><td class="num">$20,000.00<span class="est"></span><span class="run">Running total $1,379,512.14<span class="est"></span></span></td></tr><tr class="ms"><td class="date">February</td><td class="item"><span class="msd">◆</span>Houston Levee upgrade</td><td></td></tr><tr><td class="date"><span class="wd">Mon </span>22 Feb</td><td class="item"><b>Rigging Labor</b><span class="note">Billed after install</span></td><td class="num">$20,000.00<span class="est">est.</span></td></tr></tbody></table></div></section><section><div class="section-label">Documents</div><h2>Quotes and invoices</h2><div class="docs share"><div class="doc-card" id="doc-solotech-deposit"><div class="doc-title"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span>Solotech deposit invoice <span class="nw">DEP-SI000066</span></span></div><div class="doc-meta">Solotech · 13 Aug 2026</div><p>ROE JET3.1 LED system, hanging, with Nova V4. Half is the deposit, required in advance; the other half is the balance.</p><div class="doc-sums"><span>Total $992,460.74</span><span>Paid $496,230.37</span><span>Balance (50%): $496,230.37, due 4 Jan 2027</span></div><details class="view"><summary><span class="closed">View invoice</span><span class="opened">Hide invoice</span></summary><div class="view-body"><div class="doc-actions"><button class="save-pdf" type="button" data-src="docs/solotech-deposit.pdf" data-name="Solotech deposit invoice DEP-SI000066.pdf" hidden>Save PDF</button><span class="save-status" role="status"></span></div><div class="scan"><img src="docs/solotech-deposit-1.png" width="1276" height="1652" loading="lazy" alt="Solotech deposit invoice DEP-SI000066"></div><p class="share-note">This copy shows the invoice page only. The page with Solotech’s bank details is left out.</p></div></details></div><div class="doc-card" id="doc-fivepoints-hoists"><div class="doc-title"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span>Five Points Rigging quote <span class="nw">26-0270</span></span></div><div class="doc-meta">Five Points Rigging · 29 Oct 2026</div><p>Four used 500 kg ChainMaster Vario hoists ($6,000 each) with MK2 drives ($7,500 each) and drive cable sets ($711.85 each); the chain and new chain bags are included. Two weeks’ rental of four 1000 kg Varios comes free with the purchase.</p><div class="doc-sums"><span>Total $56,847.40</span><span>Still to pay: $56,847.40, planned 5 Nov 2026</span></div><details class="view"><summary><span class="closed">View quote</span><span class="opened">Hide quote</span></summary><div class="view-body"><div class="doc-actions"><button class="save-pdf" type="button" data-src="docs/fivepoints-hoists.pdf" data-name="Five Points Rigging quote 26-0270.pdf" hidden>Save PDF</button><span class="save-status" role="status"></span></div><div class="scan"><img src="docs/fivepoints-hoists-1.png" width="1275" height="1650" loading="lazy" alt="Five Points Rigging quote 26-0270, page 1"></div><div class="scan"><img src="docs/fivepoints-hoists-2.png" width="1275" height="1650" loading="lazy" alt="Five Points Rigging quote 26-0270, page 2"></div><p class="share-note">This copy leaves out the blank signature page.</p></div></details></div><div class="doc-card" id="doc-solotech-cameras"><div class="doc-title"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span>Solotech camera quote <span class="nw">SQ-47241</span></span></div><div class="doc-meta">Solotech · 30 Oct 2026</div><p>11 RED V-RAPTOR XE cameras with RF mounts ($14,201 each), two Canon RF 70–200mm F2.8 lenses ($2,860 each), three Canon RF 24–105mm F2.8 lenses ($2,949 each), six Canon EF-EOS R mount adapters ($120 each) for existing EF lenses, and $886 shipping. Solotech asks for 100% up front, and the prices hold until 25 Nov 2026.</p><div class="doc-sums"><span>Total $172,384.00</span><span>Still to pay: $172,384.00, planned 4 Jan 2027</span></div><details class="view"><summary><span class="closed">View quote</span><span class="opened">Hide quote</span></summary><div class="view-body"><div class="doc-actions"><button class="save-pdf" type="button" data-src="docs/solotech-cameras.pdf" data-name="Solotech camera quote SQ-47241.pdf" hidden>Save PDF</button><span class="save-status" role="status"></span></div><div class="scan"><img src="docs/solotech-cameras-1.png" width="1275" height="1650" loading="lazy" alt="Solotech camera quote SQ-47241, page 1"></div><div class="scan"><img src="docs/solotech-cameras-2.png" width="1275" height="1650" loading="lazy" alt="Solotech camera quote SQ-47241, page 2"></div><p class="share-note">This copy shows the quote and its totals. The signature page and Solotech’s terms and conditions are left out.</p></div></details></div><div class="doc-card" id="doc-vello-proforma"><div class="doc-title"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span>Vello pro forma invoice <span class="nw">V20261119Z1</span></span></div><div class="doc-meta">Vello Light · 19 Nov 2026</div><p>80 Vello Storm 4000 IP65 LED moving strobes at $328 each, 6 BSWF1000 LED moving heads at $1,180 each (2 power supplies and 2 LED drivers included at no charge), and $4,500 for door-to-door sea shipping with local tariffs included. Vello asks for payment in full before it ships.</p><div class="doc-sums"><span>Total $37,820.00</span><span>Still to pay: $37,820.00, planned 30 Nov 2026</span></div><details class="view"><summary><span class="closed">View invoice</span><span class="opened">Hide invoice</span></summary><div class="view-body"><div class="doc-actions"><button class="save-pdf" type="button" data-src="docs/vello-proforma.pdf" data-name="Vello pro forma invoice V20261119Z1.pdf" hidden>Save PDF</button><span class="save-status" role="status"></span></div><div class="scan"><img src="docs/vello-proforma-1.png" width="1241" height="1436" loading="lazy" alt="Vello pro forma invoice V20261119Z1"></div><p class="share-note">This copy leaves out Vello’s bank details, at the bottom of the invoice and on its second page.</p></div></details></div><div class="doc-card" id="doc-red-proforma"><div class="doc-title"><svg class="ic" viewBox="0 0 12 14" aria-hidden="true"><path d="M1.5 .75h5.5l3.5 3.5v9h-9zM7 .75v3.5h3.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg><span>RED pro forma invoice <span class="nw">SO-0284755</span></span></div><div class="doc-meta">RED Digital Cinema · 13 Jul 2026<span class="chip quiet">For the record</span></div><p>3 KOMODO-X at $6,645.25 each, a DSMC3 5-pin to dual XLR adapter ($284.05) and shipping ($173.89).</p><p class="record-note">Kept for the record only. The upgrade now plans 11 RED V-RAPTOR XE cameras on Solotech’s quote SQ-47241, so these 3 KOMODO-X are not part of the project.</p><div class="doc-sums"><span>Total $20,393.69</span><span>Not counted in the project totals</span></div><details class="view"><summary><span class="closed">View invoice</span><span class="opened">Hide invoice</span></summary><div class="view-body"><div class="doc-actions"><button class="save-pdf" type="button" data-src="docs/red-proforma.pdf" data-name="RED pro forma invoice SO-0284755.pdf" hidden>Save PDF</button><span class="save-status" role="status"></span></div><div class="scan"><img src="docs/red-proforma-1.png" width="1275" height="1650" loading="lazy" alt="RED pro forma invoice SO-0284755"></div></div></details></div></div></section><footer>The Life Church · Houston Levee Upgrade · Updated 20 Nov 2026</footer>
+</div>
+<script>
+(() => {
+  const chart = document.querySelector('.chart');
+  if (!chart) return;
+  const tip = chart.querySelector('.tip');
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const hide = () => {
+    tip.hidden = true;
+    chart.querySelectorAll('svg.dim').forEach(s => s.classList.remove('dim'));
+    chart.querySelectorAll('.col.on').forEach(c => c.classList.remove('on'));
+  };
+  const show = (hit, x, y) => {
+    hide();
+    hit.closest('.col').classList.add('on');
+    hit.closest('svg').classList.add('dim');
+    tip.replaceChildren(el('div', 'tip-h', hit.dataset.month));
+    for (const [name, value, color] of JSON.parse(hit.dataset.rows)) {
+      const k = el('span', 'tip-k'); k.style.background = color;
+      const row = el('div', 'tip-r'); row.append(k, el('strong', null, value), el('span', null, name)); tip.append(row);
+    }
+    const t = el('div', 'tip-r tip-t'); t.append(el('span', 'tip-k'), el('strong', null, hit.dataset.total), el('span', null, 'Month total'));
+    tip.append(t);
+    tip.hidden = false;
+    const box = chart.getBoundingClientRect(), w = tip.offsetWidth;
+    let left = x - box.left + 14;
+    if (left + w > box.width) left = x - box.left - w - 14;
+    tip.style.left = Math.max(0, Math.min(left, box.width - w)) + 'px';
+    tip.style.top = Math.max(0, y - box.top + 14) + 'px';
+  };
+  // Mouse: follow the pointer. Touch: tap a month to show it, tap anywhere else to close.
+  chart.querySelectorAll('.hit').forEach(hit => {
+    hit.addEventListener('pointermove', e => { if (e.pointerType !== 'touch') show(hit, e.clientX, e.clientY); });
+    hit.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') hide(); });
+    hit.addEventListener('click', e => { e.stopPropagation(); show(hit, e.clientX, e.clientY); });
+    hit.addEventListener('focus', () => { const r = hit.getBoundingClientRect(); show(hit, r.left + r.width / 2, r.top + r.height / 2); });
+    hit.addEventListener('blur', hide);
+  });
+  document.addEventListener('click', hide);
+})();
+
+// A link to a document opens that document's viewer and scrolls to it.
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a.doc[data-doc]');
+  const card = a && document.getElementById('doc-' + a.dataset.doc);
+  if (!card) return;
+  e.preventDefault();
+  const view = card.querySelector('details.view');
+  if (view) view.open = true;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  card.scrollIntoView({behavior: still ? 'auto' : 'smooth', block: 'start'});
+});
+// Save PDF uses the viewer's downloads capability; the buttons stay hidden where it isn't available.
+(async () => {
+  const buttons = [...document.querySelectorAll('button.save-pdf')];
+  if (!buttons.length || !(window.claude && window.claude.use)) return;
+  let downloads = null;
+  try { downloads = await window.claude.use('downloads'); } catch (_) { downloads = null; }
+  if (!downloads) return;
+  const off = ['unavailable', 'not_granted', 'capability_disabled', 'capability_removed'];
+  for (const b of buttons) {
+    const status = b.parentElement.querySelector('.save-status');
+    b.hidden = false;
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      status.textContent = '';
+      try {
+        const res = await fetch(b.dataset.src);
+        if (!res.ok) throw {code: 'fetch_failed'};
+        // An ArrayBuffer, not a Blob: Blob saves showed the prompt but never landed in the desktop app.
+        await downloads.save({filename: b.dataset.name, data: await res.arrayBuffer()});
+        status.textContent = 'Saved';
+      } catch (err) {
+        const code = err && err.code;
+        if (code === 'declined') status.textContent = '';
+        else if (code === 'rate_limited') status.textContent = 'Another save is still waiting for an answer. Try again in a moment.';
+        else if (off.includes(code)) {
+          buttons.forEach(x => { x.hidden = true; });
+          status.textContent = 'Saving isn’t available in this view.';
+        } else status.textContent = 'The PDF couldn’t be saved. Try again.';
+      } finally {
+        b.disabled = false;
+      }
+    });
+  }
+})();
+</script>
+<script>
+if (!(window.claude && window.claude.use)) document.querySelectorAll('button.save-pdf').forEach(b => {
+  const a = Object.assign(document.createElement('a'), {href: b.dataset.src, download: b.dataset.name, textContent: 'Save PDF', className: 'save-pdf'});
+  b.replaceWith(a);
+});
+</script>
+</body>
+</html>
